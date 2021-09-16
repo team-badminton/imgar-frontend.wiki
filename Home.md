@@ -1,7 +1,7 @@
 # 🌆 Imgar Wiki :)
 Imgar 프로젝트 진행 과정에 대한 기록입니다.
 
-📌[프로젝트 페이지](https://github.com/kimjeongwonn/imgar)   
+📌[프로젝트 페이지](https://github.com/team-badminton/imgar-frontend)   
 
 ## 팀 소개
 |팀장|팀원|팀원|
