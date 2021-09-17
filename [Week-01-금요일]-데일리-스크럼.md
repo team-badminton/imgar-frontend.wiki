@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td>-</td>
+<td>imgurAPI 분석, 분석한 내용을 바탕으로 RTK query를 사용해서 query를 만들어 팀원들이 사용할 수 있도록 export #50</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td>-</td>
+<td>SearchBar 컴포넌트 구현 시작</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -35,7 +35,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td>-</td>
+<td>RTK query에서 캐싱처리에 대해 정확한 이해가 필요한 것 같음. 이후 query 로직을 튜닝하면 좋을 것 같음</td>
 </tr>
 <tr>
 <td>김영종</td>
