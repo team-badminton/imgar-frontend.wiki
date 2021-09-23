@@ -3,15 +3,15 @@
 <table>
 <tr>
 <td>김정원</td>
-<td>imgurAPI 분석, 분석한 내용을 바탕으로 RTK query를 사용해서 query를 만들어 팀원들이 사용할 수 있도록 export #50</td>
+<td></td>
 </tr>
 <tr>
 <td>김영종</td>
-<td>스프린트1 계획 수립 완료, Image 컴포넌트 구현 완료(#48), Avatar 컴포넌트 구현 시작(#1)</td>
+<td></td>
 </tr>
 <tr>
 <td>조현정</td>
-<td>스프린트1 계획 수립 완료, 이미지 카드 컴포넌트 구현 중</td>
+<td></td>
 </tr>
 </table>
 
