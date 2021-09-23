@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>storybook 과 redux 연결</td>
 </tr>
 </table>
 
@@ -43,6 +43,9 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>storybook 과 redux 연결</td>
 </tr>
 </table>
+
+### 내일 다같이 의논해야하는 것
+-[ ] media-query 관련 의논 
