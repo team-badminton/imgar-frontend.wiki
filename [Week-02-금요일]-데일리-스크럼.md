@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>auto play 토글 기능 구현 #61</td>
 </tr>
 </table>
 
