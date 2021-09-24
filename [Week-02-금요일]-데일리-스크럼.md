@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td>auto play 토글 기능 구현(#61) 이미지 카드 컴포넌트 내 제목 글자수 제한(#63) 이미지 카드 컴포넌트 storybook(#64) Sprint1Feedback 후 수정해야되는 사항(#68)</td>
+<td>auto play 토글 기능 구현(#61), 이미지 카드 컴포넌트 내 제목 글자수 제한(#63), 이미지 카드 컴포넌트 storybook(#64), Sprint1Feedback 후 수정해야되는 사항(#68)</td>
 </tr>
 </table>
 
