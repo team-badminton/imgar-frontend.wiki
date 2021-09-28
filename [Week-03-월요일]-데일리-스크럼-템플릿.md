@@ -3,15 +3,15 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Sprint2 계획 수립,</td>
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>Sprint2 계획 수립,</td>
 </tr>
 <tr>
 <td>조현정</td>
-<td>Masonry 레이아웃 구현을 위한 방법 결정 및 기본 코드 작성</td>
+<td>Sprint2 계획 수립, Masonry 레이아웃 구현을 위한 방법 결정 및 기본 코드 작성</td>
 </tr>
 </table>
 
