@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Header 컴포넌트를 MainContainer 컴포넌트로 변경(헤더와 본문을 하나로 묶어야 레이아웃이 구성될 수 있음), MainContainer 컴포넌트 애니메이션 구현</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>야무님 수정사항 반영하기, 프로필 페이지 만들기</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -35,7 +35,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>선언형 으로 작성한 애니메이션 개선사항 없을지 생각 해보기 (라이브러리 사용 등)</td>
 </tr>
 <tr>
 <td>김영종</td>
