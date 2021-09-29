@@ -7,7 +7,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td>Sprint2 계획 수립,</td>
+<td>Sprint2 계획 수립, Avatar, PostHeader, Button, Image 컴포넌트 수정 중(#75)</td>
 </tr>
 <tr>
 <td>조현정</td>
@@ -23,7 +23,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>공용 헤더 컴포넌트, Avatar MetaInfo (views, time) 포맷팅 </td>
 </tr>
 <tr>
 <td>조현정</td>
