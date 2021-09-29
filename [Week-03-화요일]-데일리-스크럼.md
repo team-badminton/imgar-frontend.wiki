@@ -7,7 +7,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>Button 컴포넌트 interface부분에서 $(transient)를 사용하지 않도록 수정, 새로운 룰에 따른 상식선에 알 수 없는 defaultProp 모두 제거, Avatar, Button, Image, PostHeader 리펙토링 </td>
 </tr>
 <tr>
 <td>조현정</td>
@@ -23,7 +23,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>1차 pullrequest 피드백 사항 모두 반영하기, PostComponents 구현 시작</td>
 </tr>
 <tr>
 <td>조현정</td>
@@ -39,7 +39,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>Avatar 컴포넌트를 구현하며, 확장에 용이한 컴포넌트를 설계하는 방법에 대해 깊게 고민하였다. 확장에 용이하면 컴포넌트 설계 난이도가 높아지고, 도메인을 제거함에 따라 interface가 복잡해질 가능성이 있다. 프로젝트를 완수하기 위한 시간이 한정적이기 때문에 너무 복잡하지 않은 적당선에서 컴포넌트를 구현하자.</td>
 </tr>
 <tr>
 <td>조현정</td>
