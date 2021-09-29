@@ -3,15 +3,15 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>코드리뷰, </td>
 </tr>
 <tr>
 <td>김영종</td>
-<td>React-moment를 사용하여 relative time을 출력하도록 로직 구현 #98</td>
+<td>코드리뷰, React-moment를 사용하여 relative time을 출력하도록 로직 구현 #98</td>
 </tr>
 <tr>
 <td>조현정</td>
-<td>Masonry 레이아웃 transform 계산 알고리즘 구현 #87</td>
+<td>코드리뷰, Masonry 레이아웃 transform 계산 알고리즘 구현 #87, 이미지 카드 컴포넌트 레이아웃 접근성 준수 #90, 이미지 카드 컴포넌트 waterfall 레이아웃 구현 #11(반응형 제외)</td>
 </tr>
 </table>
 
@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>야무강사님 ImageCard 컴포넌트 개선요청사항 마무리, 이미지 카테고리 DropDownMenu 컴포넌트 구현, 이미지 카테고리 구현, 이미지 카드 컨테이너 반응형 구현</td>
 </tr>
 </table>
 
@@ -43,6 +43,6 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>코드리뷰에서 해결(hotfix)</td>
 </tr>
 </table>
