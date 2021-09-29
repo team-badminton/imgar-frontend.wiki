@@ -43,6 +43,6 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td>Sprint1Feedback에서 해결</td>
+<td>Sprint1Feedback 코드 리뷰에서 해결</td>
 </tr>
 </table>
