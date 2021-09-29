@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td>ImageCard 컴포넌트 피드백 및 수정, Masonry 레이아웃 구현(일단 동작하는 코드)</td>
+<td>ImageCard 컴포넌트 피드백 및 일부 수정, Masonry 레이아웃 구현(일단 동작하는 코드)</td>
 </tr>
 </table>
 
@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td>Masonry 레이아웃 코드 리팩토링 및 uniform 레이아웃 구현</td>
+<td>Masonry 레이아웃 코드 리팩토링 및 uniform 레이아웃 구현, ImageCard 컴포넌트 피드백 및 수정</td>
 </tr>
 </table>
 
