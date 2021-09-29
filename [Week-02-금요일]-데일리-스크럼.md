@@ -7,7 +7,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>코드 리뷰, 스프린트 회고, Avatar 컴포넌트 마크업 구현 완료, Header 컴포넌트 마크업 구현 완료</td>
 </tr>
 <tr>
 <td>조현정</td>
@@ -23,7 +23,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>Avatar, PostHeader, Button, Image 컴포넌트 피드백 반영 및 수정</td>
 </tr>
 <tr>
 <td>조현정</td>
