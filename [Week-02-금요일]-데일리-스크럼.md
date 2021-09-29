@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>코드 리뷰, 스프린트 회고, Search 컴포넌트 구현완료(#59), 사이트 Route작성(#70) </td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Search 컴포넌트의 버그 수정 (#73), 공용으로 사용되는 Header 설계</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -35,7 +35,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Search 컴포넌트에서 SuggestList로 포커싱이 옮겨지면 사라지는 문제 (#73)</td>
 </tr>
 <tr>
 <td>김영종</td>
