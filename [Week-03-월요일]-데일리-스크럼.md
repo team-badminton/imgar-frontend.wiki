@@ -23,7 +23,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td>공용 헤더 컴포넌트, Avatar MetaInfo (views, time) 포맷팅 </td>
+<td>Avatar의 MetaInfo (views, time) 포맷팅 </td>
 </tr>
 <tr>
 <td>조현정</td>
