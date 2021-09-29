@@ -7,7 +7,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>React-moment를 사용하여 relative time을 출력하도록 로직 구현 #98</td>
 </tr>
 <tr>
 <td>조현정</td>
@@ -23,7 +23,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td> PostContents 컴포넌트 구현 완료</td>
 </tr>
 <tr>
 <td>조현정</td>
