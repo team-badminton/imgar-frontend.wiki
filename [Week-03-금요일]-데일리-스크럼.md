@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>MainContainer 컴포넌트 로직 재설계, cover 컴포넌트의 사이즈에 맞춰서 다시 임계값을 계산할 수 있도록 resizeObserver 활용</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Search 컴포넌트 innerHTML 제거, 프로필 페이지 About 구현</td>
 </tr>
 <tr>
 <td>김영종</td>
