@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>TabNavigation 컴포넌트 구현, Route연동</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>MainContainer 에서 cover영역에 들어간 컴포넌트의 사이즈가 바뀌어도 로직 유지되도록 설정할 것</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -35,7 +35,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>MainContainer로직이 너무 복잡한 것 같음...</td>
 </tr>
 <tr>
 <td>김영종</td>
