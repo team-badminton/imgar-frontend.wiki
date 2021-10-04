@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td>코드 리팩토링, 이미지 카테고리 구현, waterfall 레이아웃일 때, 몇몇 이미지들이 검은 색으로 빈 공간이 생기는 문제(#132)</td>
+<td>코드 리팩토링, 이미지 카테고리 구현, waterfall 레이아웃일 때, 몇몇 이미지들이 검은 색으로 빈 공간이 생기는 문제(#132), MasonryGalleryHeader의 category에 따라 sortOptionList가 보이도록 설정(#116)</td>
 </tr>
 </table>
 
@@ -43,6 +43,6 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>DropDownList 컴포넌트를 영종님도 쓰실 수 있도록 범용적으로 수정하기 위해, props를 어떻게 나눠야할 지 고민</td>
 </tr>
 </table>
