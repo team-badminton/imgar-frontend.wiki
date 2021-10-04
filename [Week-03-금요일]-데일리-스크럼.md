@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>야무강사님 ImageCard 컴포넌트 개선요청사항 마무리, 이미지 카테고리 DropDownMenu 컴포넌트 구현, 이미지 카드 컨테이너 반응형 구현</td>
 </tr>
 </table>
 
@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td>야무강사님 ImageCard 컴포넌트 개선요청사항 마무리, 이미지 카테고리 DropDownMenu 컴포넌트 구현, 이미지 카테고리 구현, 이미지 카드 컨테이너 반응형 구현</td>
+<td>코드 리팩토링, 이미지 카테고리 구현</td>
 </tr>
 </table>
 
@@ -35,11 +35,11 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>-</td>
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>-</td>
 </tr>
 <tr>
 <td>조현정</td>
