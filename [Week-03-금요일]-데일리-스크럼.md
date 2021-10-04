@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td>야무강사님 ImageCard 컴포넌트 개선요청사항 마무리, 이미지 카테고리 DropDownMenu 컴포넌트 구현, 이미지 카드 컨테이너 반응형 구현</td>
+<td>야무강사님 ImageCard 컴포넌트 개선요청사항 마무리(#93), 이미지 카테고리 DropDownMenu 컴포넌트 구현(#95), 이미지 카드 컨테이너 반응형 구현(#94), Masonry 레이아웃 transform 계산 알고리즘 리팩토링(#91), 이미지 카드 컴포넌트 uniform 레이아웃 구현(#12), translate3d 속성은 SC의 attrs를 이용해 클래스 무한 생성 방지(#105), MasonryGalleryHeader를 MasonryGallery 밖의 독립된 컴포넌트로 분리(#114), 분리된 MasonryGalleryHeader 컴포넌트의 상태를 리덕스로 관리(#115)</td>
 </tr>
 </table>
 
@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td>코드 리팩토링, 이미지 카테고리 구현</td>
+<td>코드 리팩토링, 이미지 카테고리 구현, MasonryGalleryHeader의 category에 따라 sortOptionList가 보이도록 설정</td>
 </tr>
 </table>
 
