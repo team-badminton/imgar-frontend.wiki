@@ -7,7 +7,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>Video 타입의 컨텐츠를 렌더링할 수 있도록 PostComponent 및 PostFigure 수정 (#13)</td>
 </tr>
 <tr>
 <td>조현정</td>
@@ -23,7 +23,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>댓글 컴포넌트 마크업(#31)</td>
 </tr>
 <tr>
 <td>조현정</td>
