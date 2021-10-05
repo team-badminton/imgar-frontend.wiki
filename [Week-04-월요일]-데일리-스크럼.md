@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>메인화면 API v1로 변경, Tooltip 컴포넌트 제작, Profile About탭 작업</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Profile About 탭 작업완료, 로딩처리 구현, 폰트 적용</td>
 </tr>
 <tr>
 <td>김영종</td>
