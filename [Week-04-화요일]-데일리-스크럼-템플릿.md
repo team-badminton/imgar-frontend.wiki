@@ -7,7 +7,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>댓글 컴포넌트 구현중(#31)</td>
 </tr>
 <tr>
 <td>조현정</td>
@@ -44,7 +44,7 @@ DropDownList 컴포넌트와 MasonryGalleryHeader 컴포넌트 스타일 완성(
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>Button 컴포넌트에서 img prop에 svg를 Node로 입력 받았을 경우 class를 지정하여 styled component에서 css를 적용하고 있다. 하지만, svg의 css를 외부에서 수정해야하는 경우에 요소를 선택하는 점수가 class가 더 높기 때문에 적용이 안되는 문제가 발생했다. 이 구조를 어떻게 바꾸어 해결할 수 있을지 고민중이다.</td>
 </tr>
 <tr>
 <td>조현정</td>
