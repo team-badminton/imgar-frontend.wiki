@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>DropDownList 컴포넌트를 gallery 페이지에서도 쓸 수 있도록 리팩토링(#120)</td>
 </tr>
 </table>
 
