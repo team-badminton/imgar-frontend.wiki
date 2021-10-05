@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Profile About 페이지 완료, 폰트 설정, Tooltip 접근성 관련 수정, 라우팅 Suspense추가 및 Loading컴포넌트 구현, MainContainer 컴포넌트 개선</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Profile Favorite 완성하기! 제발!</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -35,7 +35,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>-</td>
 </tr>
 <tr>
 <td>김영종</td>
