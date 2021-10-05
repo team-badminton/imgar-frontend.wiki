@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td>Profile Favorite 완성하기! 제발!</td>
+<td>야무님 피드백 개선하기, Profile Favorite 완성하기! 제발!</td>
 </tr>
 <tr>
 <td>김영종</td>
