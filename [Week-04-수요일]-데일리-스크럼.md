@@ -7,11 +7,11 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>코드리뷰,</td>
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>코드리뷰, MasonryGalleryHeader 완성(#141, #140, #136, #135) DropDownList 컴포넌트 storybook 세분화(#139)</td>
 </tr>
 </table>
 
@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>DropDownList 컴포넌트와 MasonryGalleryHeader 컴포넌트 스타일 완성</td>
 </tr>
 </table>
 
