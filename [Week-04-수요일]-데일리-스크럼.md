@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td>DropDownList 컴포넌트와 MasonryGalleryHeader 컴포넌트 스타일 완성</td>
+<td>DropDownList 컴포넌트와 MasonryGalleryHeader 컴포넌트 스타일 완성, 발표 준비 및 발표</td>
 </tr>
 </table>
 
