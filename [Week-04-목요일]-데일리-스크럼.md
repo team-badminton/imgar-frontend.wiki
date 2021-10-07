@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td>발표준비, </td>
+<td>중간발표준비, </td>
 </tr>
 </table>
 
@@ -43,6 +43,6 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td>Intersection Observer를 이용한 이미지 지연 로딩 방법, 무한 스크롤로 API 추가 요청 방법</td>
+<td>카테고리 리렌더링 오류.... 대체 왜 이러는거지..? why..., Intersection Observer를 이용한 이미지 지연 로딩 방법, 무한 스크롤로 API 추가 요청 방법</td>
 </tr>
 </table>
