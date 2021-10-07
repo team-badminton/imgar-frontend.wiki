@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>(모의 코딩테스트), 이미지 지연 로딩 조사, API 응답 받기 전 Loading 컴포넌트 렌더링, MasonryGallery 컴포넌트 스타일 수정, MasonryGallery 컴포넌트 안에서 API 호출 부분 밖으로 분리, lazyLoading props를 만들어 img와 video의 lazyloading 여부 설정가능하도록 수정(#153)</td>
 </tr>
 </table>
 
@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>발표준비, </td>
 </tr>
 </table>
 
@@ -43,6 +43,6 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>Intersection Observer를 이용한 이미지 지연 로딩 방법, 무한 스크롤로 API 추가 요청 방법</td>
 </tr>
 </table>
