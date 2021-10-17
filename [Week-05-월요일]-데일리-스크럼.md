@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Comments탭 구현, momentjs를 date-fns로 변경, MainContainer 개선(z-index 문제 해결)</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>검색 결과 페이지 만들기, Comments 인피니티 스크롤 마지막 데이터 받아오고 추가요청 중단하도록 만들기</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -35,7 +35,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>-</td>
 </tr>
 <tr>
 <td>김영종</td>
