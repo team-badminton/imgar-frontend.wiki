@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>중간발표, Favorites 탭 구현(lazy컴포넌트 문제 해결), Posts탭 구현완료, Comments 부분 구현 완료</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Profile 페이지 모두 구현완료</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -35,7 +35,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Comments에서 인피니티 스크롤 구현중 Instersection Observer에서 계속해서 요청을 2번 이상 보내는 문제, momentjs가 deprecated되었기 때문에 다른 라이브러리 사용해야 하는 문제</td>
 </tr>
 <tr>
 <td>김영종</td>
