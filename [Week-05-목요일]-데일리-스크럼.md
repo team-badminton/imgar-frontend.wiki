@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>PPT 기획 및 제작</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>발표</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -35,7 +35,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>-</td>
 </tr>
 <tr>
 <td>김영종</td>
