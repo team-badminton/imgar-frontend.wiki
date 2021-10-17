@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Favorites 탭 최소구현, API 수정(V3구조에서 V1으로 받을 수 있도록 노멀라이저 추가), MainContainer내부에서 MasonryGallery동작 방식 변경</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -19,7 +19,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>중간발표준비, Favorites 완성</td>
 </tr>
 <tr>
 <td>김영종</td>
@@ -35,7 +35,7 @@
 <table>
 <tr>
 <td>김정원</td>
-<td></td>
+<td>Favorites에서 2중 중첩 라우팅을 어떻게 구현해야 하는지 생각해보기</td>
 </tr>
 <tr>
 <td>김영종</td>
