@@ -7,7 +7,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>PPT 기획 및 제작</td>
 </tr>
 <tr>
 <td>조현정</td>
@@ -23,7 +23,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>발표 준비 마무리</td>
 </tr>
 <tr>
 <td>조현정</td>
@@ -39,7 +39,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>-</td>
 </tr>
 <tr>
 <td>조현정</td>
