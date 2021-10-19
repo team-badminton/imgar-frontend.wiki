@@ -7,7 +7,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>Vote 컴포넌트 수정, Comment 내부이동 구현, Gallery 페이지 레이아웃 적용 및 반응형 구현, 그외 Button, Picture, Vote 포커스, 댓글 폼 구현</td>
 </tr>
 <tr>
 <td>조현정</td>
@@ -23,7 +23,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>모달 키보드 이벤트 구현, 우 사이드 구현</td>
 </tr>
 <tr>
 <td>조현정</td>
