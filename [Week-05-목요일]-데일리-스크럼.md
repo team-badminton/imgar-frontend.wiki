@@ -7,7 +7,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td>PPT 기획 및 제작</td>
+<td>댓글 컴포넌트에서 date key 이름 없는 경우 예외 처리 추가, PPT 기획 및 제작</td>
 </tr>
 <tr>
 <td>조현정</td>
