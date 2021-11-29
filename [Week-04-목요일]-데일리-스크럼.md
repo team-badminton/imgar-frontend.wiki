@@ -39,7 +39,7 @@
 </tr>
 <tr>
 <td>김영종</td>
-<td></td>
+<td>-</td>
 </tr>
 <tr>
 <td>조현정</td>
