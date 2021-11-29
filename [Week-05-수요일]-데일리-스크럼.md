@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>Tag 목록의 접근성 문제 해결, 스크롤 시 Masonry Gallery 헤더가 전체 헤더에 붙는 애니메이션 보완, TagDetail 페이지 구현 완료</td>
 </tr>
 </table>
 
@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>코드 정리, 리팩토링, 발표 준비</td>
 </tr>
 </table>
 
@@ -43,6 +43,6 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>-</td>
 </tr>
 </table>
