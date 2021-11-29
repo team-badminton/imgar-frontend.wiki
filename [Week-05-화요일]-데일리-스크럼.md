@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>Tag Detail 페이지 완료, 코드 정리, 리팩토링</td>
 </tr>
 </table>
 
