@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>중간 발표 준비 및 발표, 카테고리 리렌더링 오류를 해결하기 위해 DropDownList 컴포넌트를 SelectBox 컴포넌트로 수정 후 적용</td>
 </tr>
 </table>
 
@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>Masonry Gallery 무한 스크롤 기능 구현 완료</td>
 </tr>
 </table>
 
@@ -43,6 +43,6 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>-</td>
 </tr>
 </table>
