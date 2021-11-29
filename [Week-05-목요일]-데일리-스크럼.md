@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>ImageCard에 전체 이미지 개수 표기, 발표 자료 준비</td>
 </tr>
 </table>
 
