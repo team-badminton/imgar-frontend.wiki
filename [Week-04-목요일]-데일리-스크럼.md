@@ -43,6 +43,6 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td>카테고리 리렌더링 오류.... 대체 왜 이러는거지..? why..., Intersection Observer를 이용한 이미지 지연 로딩 방법, 무한 스크롤로 API 추가 요청 방법</td>
+<td>카테고리 리렌더링 오류(이건 대체 왜 이러는거지..?), Intersection Observer를 이용한 이미지 지연 로딩 방법, 무한 스크롤로 API 추가 요청 방법</td>
 </tr>
 </table>
