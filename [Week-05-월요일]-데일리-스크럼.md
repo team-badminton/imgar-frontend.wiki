@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>무한스크롤 구현을 위한 데이터 처리 구현, 무한 스크롤 기능 구현</td>
 </tr>
 </table>
 
@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>메인 페이지의 Tag 목록 구현</td>
 </tr>
 </table>
 
@@ -43,6 +43,6 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>Intersection Observer를 라이브러리 사용 없이 구현할 때, 같은 데이터를 두번 받아오는 문제</td>
 </tr>
 </table>
