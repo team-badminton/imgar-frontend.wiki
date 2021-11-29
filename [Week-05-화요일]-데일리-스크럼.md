@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>Tags 불러오는 query 추가, 태그에 따라 해당하는 Post들을 가져오는 API 추가, 메인 페이지 Tag 목록 완료</td>
 </tr>
 </table>
 
@@ -43,6 +43,6 @@
 </tr>
 <tr>
 <td>조현정</td>
-<td></td>
+<td>Tag 목록의 접근성 문제 발견</td>
 </tr>
 </table>
